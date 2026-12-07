@@ -1,5 +1,7 @@
 # AGENTS.md — bb-plugin-provider-pi-durable
 
+For owner-workspace work, read [Projects Home / AGENTS.md](https://github.com/VanDalkvist/projects-home/blob/main/AGENTS.md) (MAIN-001, Development-first, MOD-001) before planning, editing or reviewing; project-specific rules below apply within that contract.
+
 Operational guidelines and invariants for `bb-plugin-provider-pi-durable`.
 
 This repository inherits the general workspace operating contract in
